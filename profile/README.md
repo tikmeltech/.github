@@ -75,7 +75,7 @@ Based in Bangkok. Working with venues in Thailand and abroad.
 <br><sub>Digital stamp cards for nail salons, barbers, cafés and spas. Free 5-day trial.</sub>
 </td>
 <td width="33%" valign="top">
-<img src="assets/work/tapreview.jpg" alt="TapReview">
+<a href="https://tapreview-th.netlify.app"><img src="assets/work/tapreview.jpg" alt="TapReview"></a>
 <br><b>TapReview</b>
 <br><sub>NFC cards and QR stands that turn one tap into a Google review.</sub>
 </td>
