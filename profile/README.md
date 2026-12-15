@@ -6,7 +6,7 @@
 
 เว็บไซต์และระบบหลังบ้านสำหรับร้านอาหาร บาร์ ร้านทำผม สปา และโรงแรม เชื่อมต่อ PromptPay และ LINE OA พร้อมใช้งาน
 
-Based in Bangkok. Working with venues across Thailand, Vietnam and Norway.
+Based in Bangkok. Working with venues in Thailand and abroad.
 
 <br>
 
@@ -26,39 +26,22 @@ Based in Bangkok. Working with venues across Thailand, Vietnam and Norway.
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<img src="assets/work/chezdugong.jpg" alt="Chez Dugong website">
-<br><b>Chez Dugong</b> · Sao Beach, Phu Quoc
-<br><sub>Beachfront restaurant. Website, digital menu and table reservations.</sub>
-</td>
-<td width="50%" valign="top">
-<img src="assets/work/havana.jpg" alt="Havana Bar Club website">
-<br><b>Havana Bar Club</b> · Phu Quoc
-<br><sub>Beach nightclub. Website, menu and table booking.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <a href="https://goggensportpub.online"><img src="assets/work/goggen.jpg" alt="Goggen Sportpub website"></a>
 <br><b>Goggen Sportpub</b> · Drammen, Norway
 <br><sub>Sports bar. Fixtures, table booking and backoffice panel.</sub>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://queentarathaimassage.com"><img src="assets/work/queentara.jpg" alt="Pearl Queen and Queen Tara website"></a>
 <br><b>Pearl Queen &amp; Queen Tara</b> · Nonthaburi
 <br><sub>Facials, brows and Thai massage in two sister shops. Website and shared backoffice.</sub>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://twoboxhairstudio.live"><img src="assets/work/twobox.jpg" alt="Two Box Hair Studio website"></a>
 <br><b>Two Box Hair Studio</b> · Nonthaburi
 <br><sub>Night market barbershop. Website, LINE booking and loyalty card.</sub>
-</td>
-<td width="50%" valign="top">
-<img src="assets/work/merry.jpg" alt="MERRY Hair Studio website">
-<br><b>MERRY Hair Studio</b> · Bang Yai
-<br><sub>Perm and colour salon. Website with services, prices and location.</sub>
 </td>
 </tr>
 <tr>
