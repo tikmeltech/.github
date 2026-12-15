@@ -12,7 +12,7 @@ Based in Bangkok. Working with venues across Thailand, Vietnam and Norway.
 
 ### What we build
 
-| | |
+| Service | What you get |
 |:--|:--|
 | **Websites** | Mobile-first sites with menus, galleries and online booking, in TH / EN / CN |
 | **Backoffice & POS** | Bookings, orders, stock, staff and daily sales in one panel |
