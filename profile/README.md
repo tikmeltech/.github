@@ -27,12 +27,12 @@ Based in Bangkok. Working with venues across Thailand, Vietnam and Norway.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://chez-dugong-paradise.lovable.app"><img src="assets/work/chezdugong.jpg" alt="Chez Dugong website"></a>
+<img src="assets/work/chezdugong.jpg" alt="Chez Dugong website">
 <br><b>Chez Dugong</b> · Sao Beach, Phu Quoc
 <br><sub>Beachfront restaurant. Website, digital menu and table reservations.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://havanabeachbar.lovable.app"><img src="assets/work/havana.jpg" alt="Havana Bar Club website"></a>
+<img src="assets/work/havana.jpg" alt="Havana Bar Club website">
 <br><b>Havana Bar Club</b> · Phu Quoc
 <br><sub>Beach nightclub. Website, menu and table booking.</sub>
 </td>
@@ -56,7 +56,7 @@ Based in Bangkok. Working with venues across Thailand, Vietnam and Norway.
 <br><sub>Night market barbershop. Website, LINE booking and loyalty card.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://merry-bang-yai-hair.lovable.app"><img src="assets/work/merry.jpg" alt="MERRY Hair Studio website"></a>
+<img src="assets/work/merry.jpg" alt="MERRY Hair Studio website">
 <br><b>MERRY Hair Studio</b> · Bang Yai
 <br><sub>Perm and colour salon. Website with services, prices and location.</sub>
 </td>
@@ -92,7 +92,7 @@ Based in Bangkok. Working with venues across Thailand, Vietnam and Norway.
 <br><sub>Digital stamp cards for nail salons, barbers, cafés and spas. Free 5-day trial.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://premium-tap.lovable.app"><img src="assets/work/tapreview.jpg" alt="TapReview"></a>
+<img src="assets/work/tapreview.jpg" alt="TapReview">
 <br><b>TapReview</b>
 <br><sub>NFC cards and QR stands that turn one tap into a Google review.</sub>
 </td>
